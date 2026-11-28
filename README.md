@@ -4,4 +4,4 @@
 |---|---|---|
 | Array | 27/11/26 | [1838. Frequency of the Most Frequent Element](https://leetcode.com/problems/frequency-of-the-most-frequent-element/) |
 | String | 27/11/26 | [344. Reverse String](https://leetcode.com/problems/reverse-string/) |
-| | |
+| String | 28/11/26 | [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) |
