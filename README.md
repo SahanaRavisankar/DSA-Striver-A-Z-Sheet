@@ -8,3 +8,4 @@
 | String | 28/11/26 | [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/description/) |
 | String | 28/11/26 | [1903. Largest Odd Number in String](https://leetcode.com/problems/largest-odd-number-in-string/) |
 | String | 30/11/26 | [451. Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) |
+| String | 30/11/26 | [796. Rotate String](https://leetcode.com/problems/rotate-string/) |
