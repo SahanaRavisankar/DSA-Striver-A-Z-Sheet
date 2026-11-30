@@ -10,3 +10,4 @@
 | String | 30/11/26 | [451. Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) |
 | String | 30/11/26 | [796. Rotate String](https://leetcode.com/problems/rotate-string/) |
 | String | 30/11/26 | [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) |
+| String | 30/11/26 | [205. Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) |
