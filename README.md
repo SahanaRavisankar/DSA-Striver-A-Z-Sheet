@@ -16,3 +16,5 @@
 | Array | 01/12/26 | [189. Rotate Array](https://leetcode.com/problems/rotate-array/) |
 | Array | 01/12/26 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) |
 | Array | 01/12/26 | [2149. Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign/) |
+| Array | 01/12/26 | [268. Missing Number](https://leetcode.com/problems/missing-number/) |
+| Array | 01/12/26 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) |
