@@ -21,3 +21,4 @@
 | Array | 01/12/26 | [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) |
 | Array | 01/12/26 | [118. Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) |
 | Array | 01/12/26 | [119. Pascal's Triangle](https://leetcode.com/problems/pascals-triangle-ii/) |
+| Array | 01/12/26 | [48. Rotate Image](https://leetcode.com/problems/rotate-image/) |
