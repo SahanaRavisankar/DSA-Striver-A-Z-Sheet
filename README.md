@@ -19,3 +19,5 @@
 | Array | 01/12/26 | [268. Missing Number](https://leetcode.com/problems/missing-number/) |
 | Array | 01/12/26 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) |
 | Array | 01/12/26 | [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) |
+| Array | 01/12/26 | [118. Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) |
+| Array | 01/12/26 | [119. Pascal's Triangle](https://leetcode.com/problems/pascals-triangle-ii/) |
