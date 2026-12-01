@@ -12,3 +12,4 @@
 | String | 30/11/26 | [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) |
 | String | 30/11/26 | [205. Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) |
 | Recursion | 30/11/26 | [509. Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) |
+| Array | 01/12/26 | [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) |
