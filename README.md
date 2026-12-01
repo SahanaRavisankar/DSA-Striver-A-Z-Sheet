@@ -14,3 +14,4 @@
 | Recursion | 30/11/26 | [509. Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) |
 | Array | 01/12/26 | [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) |
 | Array | 01/12/26 | [189. Rotate Array](https://leetcode.com/problems/rotate-array/) |
+| Array | 01/12/26 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) |
