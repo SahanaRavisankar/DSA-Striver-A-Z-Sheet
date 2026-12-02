@@ -25,3 +25,4 @@
 | Array | 01/12/26 | [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) |
 | Array | 02/12/26 | [73. Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) |
 | Array | 02/12/26 | [15. 3Sum](https://leetcode.com/problems/3sum/) |
+| Array | 02/12/26 | [31. Next Permutation](https://leetcode.com/problems/next-permutation/) |
