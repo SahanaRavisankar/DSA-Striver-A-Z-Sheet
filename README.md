@@ -32,3 +32,4 @@
 | 28 | Array | 03/12/26 | [229. Majority Element II](https://leetcode.com/problems/majority-element-ii/) |
 | 29 | Hashing | 03/12/26 | [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) |
 | 30 | Hashing | 03/12/26 | [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) |
+| 31 | Binary Search | 03/12/26 | [704. Binary Search](https://leetcode.com/problems/binary-search/) |
