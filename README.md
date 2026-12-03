@@ -30,4 +30,5 @@
 | 26 | Array | 02/12/26 | [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) |
 | 27 | Array | 02/12/26 | [152. Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) |
 | 28 | Array | 03/12/26 | [229. Majority Element II](https://leetcode.com/problems/majority-element-ii/) |
-| 29 | Hashing | 03/12/26 | [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k) |
+| 29 | Hashing | 03/12/26 | [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) |
+| 30 | Hashing | 03/12/26 | [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) |
