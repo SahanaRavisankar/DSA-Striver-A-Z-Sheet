@@ -36,3 +36,4 @@
 | 32 | Binary Search | 03/12/26 | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) |
 | 32 | Binary Search | 03/12/26 | [34. Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) |
 | 33 | Binary Search | 03/12/26 | [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) |
+| 33 | Binary Search | 03/12/26 | [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) |
