@@ -42,3 +42,4 @@
 | 38 | Binary Search | 05/12/26 | [1283. Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/) |
 | 39 | Binary Search | 05/12/26 | [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) |
 | 40 | Binary Search | 05/12/26 | [1482. Minimum Number of Days to Make m Bouquets](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) |
+| 41 | Binary Search | 05/12/26 | [1011. Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) |
