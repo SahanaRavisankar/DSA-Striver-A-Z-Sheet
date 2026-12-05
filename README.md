@@ -40,4 +40,5 @@
 | 36 | Binary Search | 03/12/26 | [540. Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) |
 | 37 | Binary Search | 05/12/26 | [69. Sqrt(x)](https://leetcode.com/problems/sqrtx/) |
 | 38 | Binary Search | 05/12/26 | [1283. Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/) |
-| 39 | Binary Search | 05/12/26 | [](https://leetcode.com/problems/koko-eating-bananas/) |
+| 39 | Binary Search | 05/12/26 | [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) |
+| 40 | Binary Search | 05/12/26 | [1482. Minimum Number of Days to Make m Bouquets](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) |
