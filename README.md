@@ -38,3 +38,4 @@
 | 34 | Binary Search | 03/12/26 | [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) |
 | 35 | Binary Search | 03/12/26 | [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) |
 | 36 | Binary Search | 03/12/26 | [540. Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) |
+| 37 | Binary Search | 05/12/26 | [69. Sqrt(x)](https://leetcode.com/problems/sqrtx/) |
