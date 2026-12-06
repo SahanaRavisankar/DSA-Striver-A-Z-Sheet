@@ -44,3 +44,4 @@
 | 40 | Binary Search | 05/12/26 | [1482. Minimum Number of Days to Make m Bouquets](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) |
 | 41 | Binary Search | 05/12/26 | [1011. Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) |
 | 42 | Binary Search | 05/12/26 | [1539. Kth Missing Positive Number](https://leetcode.com/problems/kth-missing-positive-number/) |
+| 43 | Recursion | 06/12/26 | [50. Pow(x, n)](https://leetcode.com/problems/powx-n/) |
