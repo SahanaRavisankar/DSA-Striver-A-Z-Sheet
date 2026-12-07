@@ -47,3 +47,4 @@
 | 43 | Recursion | 06/12/26 | [50. Pow(x, n)](https://leetcode.com/problems/powx-n/) |
 | 44 | Recursion | 06/12/26 | [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) |
 | 45 | Recursion | 06/12/26 | [78. Subsets](https://leetcode.com/problems/subsets/) |
+| 46 | Recursion | 07/12/26 | [1922. Count Good Numbers](https://leetcode.com/problems/count-good-numbers/) |
