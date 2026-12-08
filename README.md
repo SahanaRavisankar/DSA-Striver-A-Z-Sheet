@@ -52,3 +52,4 @@
 | 48 | Binary Search | 08/12/26 | [162. Find Peak Element](https://leetcode.com/problems/find-peak-element/) |
 | 49 | Binary Search | 08/12/26 | [410. Split Array Largest Sum](https://leetcode.com/problems/find-peak-element/) |
 | 50 | Binary Search | 08/12/26 | [74. Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) |
+| 51 | Binary Search | 08/12/26 | [240. Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) |
