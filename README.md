@@ -49,3 +49,4 @@
 | 45 | Recursion | 06/12/26 | [78. Subsets](https://leetcode.com/problems/subsets/) |
 | 46 | Recursion | 07/12/26 | [1922. Count Good Numbers](https://leetcode.com/problems/count-good-numbers/) |
 | 47 | Binary Search | 07/12/26 | [4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) |
+| 48 | Binary Search | 08/12/26 | [162. Find Peak Element](https://leetcode.com/problems/find-peak-element/) |
